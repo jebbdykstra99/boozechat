@@ -612,5 +612,9 @@
   "skin": {
     "keepBrandTitle": "true"
   },
-  "accountsOpen": true
+  "accountsOpen": true,
+  "features": {
+    "following": true,
+    "notifs": true
+  }
 }
